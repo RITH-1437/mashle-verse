@@ -48,6 +48,11 @@ def head(page, title, desc, up=""):
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
 <meta name="theme-color" content="{SITE['themeColor']}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mashle Verse">
+<meta property="og:title" content="{E(title)}">
+<meta property="og:description" content="{E(desc)}">
+<meta name="twitter:card" content="summary">
 <link rel="icon" href="{up}assets/cover/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
