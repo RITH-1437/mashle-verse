@@ -23,7 +23,6 @@
   --shadow: 0 18px 50px -24px rgba(0, 0, 0, .9);
 }
 ::selection { background: rgba(243, 211, 138, .35); color: #fff; }
-.panel::before { content: ""; position: absolute; inset: 4px; border-radius: calc(var(--radius) - 3px); pointer-events: none; border: 1px solid rgba(243, 211, 138, .06); }
 .section-title { letter-spacing: 1px; }
 .section-title em { font-style: normal; color: var(--accent-soft); }
 .card { background: #13111a; }
@@ -43,7 +42,7 @@
 @keyframes float { 50% { transform: translateY(-8px); } }
 
 /* -------------------------------------------------------- magic marks */
-.mark-figure { display: flex; gap: 10px; justify-content: center; align-items: center; height: 70px; margin: 4px 0 16px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: rgba(155, 123, 255, .08); }
+.mark-figure { display: flex; gap: 10px; justify-content: center; align-items: center; height: 70px; margin: 4px 0 16px; border: 0; border-radius: var(--radius-sm); background: rgba(155, 123, 255, .08); }
 .mark-figure i { display: block; width: 5px; height: 44px; border-radius: 3px; background: #c9b4ff; box-shadow: 0 0 10px rgba(155, 123, 255, .7); }
 .mark-figure span { color: var(--text-faint); font: 600 12px var(--display); letter-spacing: 2px; text-transform: uppercase; }
 
@@ -66,10 +65,9 @@
   .hero-crest .ring, .hero-crest .float { animation: none; }
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
 }
-/* Windows high-contrast: keep chips, badges and the mark lines visible. */
+/* Windows high-contrast: keep the mark lines visible. */
 @media (forced-colors: active) {
   .mark-figure i { background: CanvasText; box-shadow: none; }
-  .badge, .chip { border: 1px solid CanvasText; }
 }
 
 /* Cinzel is wide: on small phones the brand was cut to "Mashle Ver…". */
