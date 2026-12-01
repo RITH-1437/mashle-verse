@@ -316,7 +316,8 @@ button.ability:hover { border-color: var(--c, var(--accent)); }
 .rtable th[aria-sort="descending"] button::after { content: " ▼"; color: var(--accent); }
 .rtable td { padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: middle; }
 .rtable tbody tr { cursor: pointer; transition: background .15s; }
-.rtable tbody tr:hover, .rtable tbody tr:focus-visible { background: var(--hover); outline: none; }
+.rtable tbody tr:hover { background: var(--hover); }
+.rtable tbody tr:focus-visible { background: var(--hover); outline: 2px solid var(--focus); outline-offset: -2px; }
 .who { display: flex; align-items: center; gap: 10px; }
 .who .art { width: 36px; height: 46px; flex: none; border-radius: 6px; border: 1px solid var(--line); }
 .who b { display: block; font: 700 16px/1.15 var(--display); }
@@ -525,6 +526,9 @@ button.ability:hover { border-color: var(--c, var(--accent)); }
   .card-body { padding: 10px 11px 12px; }
   .roster-tools { grid-template-columns: 1fr; }
   .tier { padding: 10px 12px; grid-template-columns: 50px minmax(0, 1fr) 34px; }
+  .tab { min-height: 44px; }
+  .chip { min-height: 40px; }
+  .pager button { min-width: 44px; height: 44px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
